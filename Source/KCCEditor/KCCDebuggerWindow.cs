@@ -74,7 +74,7 @@ public class KCCDebuggerWindow : EditorWindow
 			Parent = this,
 		};
 
-		_recordButton = _toolStrip.AddButton(Editor.Icons.Play64);
+		_recordButton = _toolStrip.AddButton(Editor.Icons.Generic_Play);
 
 		#if KCC_DEBUGGER
 		_recordButton.AutoCheck = true;
@@ -255,7 +255,7 @@ public class KCCDebuggerWindow : EditorWindow
 	private void OnRecordingChanged()
 	{
 		KCCDebugger.Enabled = Recording;
-		_recordButton.Icon = Recording ? Editor.Icons.Stop64 : Editor.Icons.Play64;
+		_recordButton.Icon = Recording ? Editor.Icons.Generic_Stop : Editor.Icons.Generic_Play;
 
 		if(!Recording)
 		{
